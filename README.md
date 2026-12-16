@@ -1,5 +1,7 @@
 # cert-sentinel
 
+[English](README.md) · [Українська](README.uk.md)
+
 > Automated SSL/TLS certificate expiration monitor and Prometheus exporter with Webhook alerting written in **Go**.
 
 [![Go](https://img.shields.io/badge/Go-1.22-00ADD8?style=flat-square&logo=go)](https://golang.org)
